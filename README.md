@@ -79,11 +79,15 @@ status:   open to AI/ML, data and software roles
 **Education:** B.Tech CSE (AI & ML), JECRC University, Jul 2023 to Jun 2027, CGPA 8.69/10
 
 <a name="telemetry"></a>
-<img src="assets/h-telemetry.svg" width="100%" alt="Telemetry"/>
+<p align="center">
+  <a href="https://leetcode.com/u/Devendra_Choudhary/">
+    <img src="https://leetcard.jacoblin.cool/Devendra_Choudhary?ext=heatmap&colors=%23050816,%231b2347,%23f2fbff,%238fa6d6,%2322f0ff,%2322f0ff,%238b5cff,%23ff3dcb&radius=16&border=2" width="100%" alt="LeetCode stats"/>
+  </a>
+</p>
 
-[![LeetCode stats](https://leetcard.jacoblin.cool/Devendra_Choudhary?theme=dark&ext=heatmap)](https://leetcode.com/u/Devendra_Choudhary/)
-
-<img src="https://ghchart.rshah.org/22F0FF/DevendraChoudhary1005" width="100%" alt="GitHub contribution calendar"/>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DevendraChoudhary1005&bg_color=050816&color=22f0ff&line=8b5cff&point=ff3dcb&area=true&area_color=8b5cff&hide_border=true" width="100%" alt="GitHub activity graph"/>
+</p>
 
 <a name="connect"></a>
 <img src="assets/h-connect.svg" width="100%" alt="Open a channel"/>
